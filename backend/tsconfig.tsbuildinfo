@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/server.ts","./src/config/gemini.ts","./src/routes/chats.routes.ts","./src/services/gemini.services.ts","./src/types/message.types.ts"],"version":"6.0.3"}
